@@ -1,0 +1,10 @@
+Chuyên sản xuất Ghế Nail, Ghế làm móng, ghế Spa, Bàn Nail , Ghe Spa Pedicure , Ghe Foot , Ghế Massage , Giường Gội , ghế cắt tóc , Giường Massage, cho các tiệm Nail, Spa, Salon và trung tâm chăm sóc sắc đẹp trên toàn quốc.
+
+[Nội thất Đạt Phát](http://noithatdatphat.com/ghe-nailsspa.htm) - Đơn vị uy tín trong lĩnh vực sofa tại HCM, Với tay nghề trên 20 năm kinh nghiệm, xưởng sản xuất Sofa, Salon trên 1000m vuông, nguồn gỗ nhập khẩu từ Lào, Campuchia, chất liệu nệm D40 cũng nguồn vải bọc Nỉ, Nhung, Simili, Bố... nhập khẩu cao cấp sẽ cam kết cho khách hàng Bộ ghế Nail, ghế Spa giá rẻ nhất thị trường, đảm bảo uy tín chất lượng bảo hành từ 5 năm trở lên cho mỗi bộ ghế làm Nail, ghế Spa đẹp.
+
+Ngoài sản xuất ghế Spa, ghế Nail chúng tôi còn sản xuất giường Spa, Giường Masage, Ghế matxa cao cấp...Một bộ ghế Spa, ghế làm móng bao gồm: ghế làm móng (ghế Nail), ghế đôn, chậu rửa...giá cả cạnh tranh, sản phẩm ghế Spa, ghế Nail đa dạng về mẫu mã, kích thước ghế Nail phù hợp với vóc dáng người Việt Nam. Đem lại cảm giác thoải mái, thư giản cho khách hàng, tạo ấn tượng khó phai... 100% khách hàng sử dụng sản phẩm ghế Spa, ghế Nail tại cty Nội Thất Đạt Phát của chúng tôi cho biết 80% khách hàng quay lại tiện Nail, Tiệm Spa của họ vì hoàn toàn hài lòng với sản phẩm và dịch vụ của Tiệm Nail, tiệm Spa.
+
+
+Tư vấn chọn ghế Nail phù hợp với không gian diện tích, kiến trúc nội thất tiệm Nail, Spa. Nhận sản xuất ghế làm Nail theo yêu cầu của khách hàng, bạn muốn có những bộ ghế sofa Nail giá rẻ hay những bộ ghế Nail cao cấp, chúng tôi đều đáp ứng yêu cầu của bạn, Cam kết chất lượng. Miễn phí giao hàng khu vực nội thành HCM.
+
+Nhận thiết kế thi công tiệm Nail, Spa, trang trí nội thất tiệm Nail đẹp. Ưu đãi giảm giá đối với khách hàng sử dụng dịch vụ thi công trang trí tiệm Nail trọn gói, miễn phí thiết kế mẫu 3D
